@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Personal resume portfolio of Hari Priya Muthukrishnan — B.Tech Computer Science and Business Systems student at Thiagarajar College of Engineering, Madurai (CGPA: 8.59/10)."
+  />
+  <title>Hari Priya Muthukrishnan | Portfolio &amp; Resume</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Fraunces (with system font fallbacks) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a href="#home" class="brand" aria-label="Hari Priya Muthukrishnan Home">
+        <span class="brand-mark" aria-hidden="true">HP</span>
+        <span class="brand-text">Hari Priya</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#leadership" class="nav-link">Leadership</a></li>
+        <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="hero section">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>B.Tech Computer Science and Business Systems Student</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I&apos;m <span class="accent-text">Hari Priya Muthukrishnan</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Thiagarajar College of Engineering, Madurai &bull; CGPA: 8.59/10
+          </p>
+
+          <p class="hero-intro">
+            Computer Science and Business Systems undergraduate passionate about
+            programming, software development, structured problem-solving, and
+            emerging technologies—focused on building practical, reliable, and
+            impactful software solutions.
+          </p>
+
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" id="openResumeBtn">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+                <line x1="16" y1="13" x2="8" y2="13" />
+                <line x1="16" y1="17" x2="8" y2="17" />
+              </svg>
+              <span>View My Resume</span>
+            </button>
+
+            <!--
+              RESUME DOWNLOAD: Place your original resume PDF named "resume.pdf" in the project root folder.
+              When present, this button downloads resume.pdf directly.
+            -->
+            <a
+              href="resume.pdf"
+              download="Hari_Priya_Muthukrishnan_Resume.pdf"
+              class="btn btn-accent"
+              id="heroDownloadResumeBtn"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>Download Resume</span>
+            </a>
+
+            <a href="#projects" class="btn btn-secondary">
+              <span>Explore My Projects</span>
+            </a>
+
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <div class="hero-bottom-row">
+            <div class="hero-meta">
+              <div class="meta-item">
+                <span class="meta-label">Degree</span>
+                <span class="meta-value">B.Tech CSBS</span>
+              </div>
+              <div class="meta-divider" aria-hidden="true"></div>
+              <div class="meta-item">
+                <span class="meta-label">CGPA</span>
+                <span class="meta-value">8.59 / 10</span>
+              </div>
+              <div class="meta-divider" aria-hidden="true"></div>
+              <div class="meta-item">
+                <span class="meta-label">Location</span>
+                <span class="meta-value">Madurai, Tamil Nadu, India</span>
+              </div>
+            </div>
+
+            <div class="hero-socials" aria-label="Social Profiles">
+              <a
+                href="https://github.com/mharipriya12"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon-btn"
+                aria-label="GitHub profile of Hari Priya Muthukrishnan"
+                title="GitHub"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                </svg>
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/hari-priya-muthukrishnan-2b5b47318/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon-btn"
+                aria-label="LinkedIn profile of Hari Priya Muthukrishnan"
+                title="LinkedIn"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" data-delay="120">
+          <div class="photo-frame">
+            <div class="photo-accent-ring" aria-hidden="true"></div>
+            <img
+              src="profile.png"
+              alt="Portrait of Hari Priya Muthukrishnan"
+              class="profile-photo"
+              id="profilePhoto"
+            />
+            <div class="photo-fallback" id="photoFallback" aria-hidden="true">
+              <span class="fallback-initials">HP</span>
+              <span class="fallback-hint">Profile photo unavailable</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT & AREAS OF INTEREST ==================== -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Software Engineering Meets Business Systems</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="card about-card reveal">
+            <p class="about-lead">
+              I am <strong>Hari Priya Muthukrishnan</strong>, a B.Tech Computer
+              Science and Business Systems student at Thiagarajar College of
+              Engineering, Madurai, maintaining a CGPA of <strong>8.59/10</strong>.
+            </p>
+            <p>
+              I am passionate about software development, artificial intelligence,
+              web development, and emerging technologies. My coursework and
+              hands-on projects allow me to combine core computer science
+              fundamentals—algorithms, object-oriented programming, databases,
+              and system design—with structured business and analytical thinking.
+            </p>
+            <p>
+              Through internships, technical projects, and campus leadership
+              roles, I continuously strive to build dependable software solutions,
+              learn modern tools, and contribute effectively to collaborative
+              engineering teams.
+            </p>
+          </div>
+
+          <div class="about-interests reveal" data-delay="100" aria-labelledby="interestsHeading">
+            <h3 id="interestsHeading" class="subsection-heading">Areas of Interest</h3>
+
+            <div class="card highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 2a4 4 0 0 1 4 4v1a3 3 0 0 1 3 3v1a3 3 0 0 1-1 2.24V15a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4v-1.76A3 3 0 0 1 5 11v-1a3 3 0 0 1 3-3V6a4 4 0 0 1 4-4z" />
+                  <line x1="9" y1="10" x2="9.01" y2="10" />
+                  <line x1="15" y1="10" x2="15.01" y2="10" />
+                </svg>
+              </div>
+              <div>
+                <h4>Artificial Intelligence</h4>
+                <p>Applying machine learning, computer vision, and intelligent fraud/risk scoring to practical problems.</p>
+              </div>
+            </div>
+
+            <div class="card highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <polyline points="16 18 22 12 16 6" />
+                  <polyline points="8 6 2 12 8 18" />
+                </svg>
+              </div>
+              <div>
+                <h4>Web Development</h4>
+                <p>Designing clean, responsive, and accessible web interfaces backed by reliable application logic.</p>
+              </div>
+            </div>
+
+            <div class="card highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+                  <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+                  <line x1="12" y1="22.08" x2="12" y2="12" />
+                </svg>
+              </div>
+              <div>
+                <h4>Research and Emerging Technologies</h4>
+                <p>Exploring blockchain smart contracts, IoT hardware integration, and enterprise software systems.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION SECTION ==================== -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Education</span>
+          <h2 class="section-title">Academic Timeline</h2>
+          <p class="section-subtitle">
+            Academic progression from secondary schooling to undergraduate engineering.
+          </p>
+        </div>
+
+        <div class="timeline vertical-timeline">
+          <article class="card timeline-card reveal">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <div class="timeline-badge">Undergraduate</div>
+            <div class="timeline-header">
+              <div>
+                <h3>B.Tech – Computer Science and Business Systems</h3>
+                <p class="institution">Thiagarajar College of Engineering, Madurai</p>
+              </div>
+              <div class="score-pill">CGPA: 8.59/10</div>
+            </div>
+            <p class="timeline-meta">Madurai, Tamil Nadu, India &bull; Ongoing Undergraduate Program</p>
+            <p class="timeline-desc">
+              Pursuing core computer science engineering alongside business systems,
+              databases, algorithms, and software development methodologies.
+            </p>
+          </article>
+
+          <article class="card timeline-card reveal" data-delay="80">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <div class="timeline-badge subtle">Class XII</div>
+            <div class="timeline-header">
+              <div>
+                <h3>Higher Secondary Certificate (Class XII)</h3>
+                <p class="institution">Oxford Matriculation Higher Secondary School</p>
+              </div>
+              <div class="score-pill">91.5%</div>
+            </div>
+            <p class="timeline-meta">Academic Year: 2023–2024 &bull; Location: Sivagangai</p>
+          </article>
+
+          <article class="card timeline-card reveal" data-delay="140">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <div class="timeline-badge subtle">Class X</div>
+            <div class="timeline-header">
+              <div>
+                <h3>Secondary School Certificate (Class X)</h3>
+                <p class="institution">Oxford Matriculation Higher Secondary School</p>
+              </div>
+              <div class="score-pill">92.2%</div>
+            </div>
+            <p class="timeline-meta">Academic Year: 2021–2022 &bull; Location: Sivagangai</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TECHNICAL SKILLS SECTION ==================== -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Technical Skills</span>
+          <h2 class="section-title">Skills &amp; Core Competencies</h2>
+          <p class="section-subtitle">
+            Organized across programming languages, databases, core computer science foundations, and web technologies.
+          </p>
+        </div>
+
+        <div class="skills-categories">
+          <article class="card skill-category-card reveal">
+            <div class="skill-cat-header">
+              <span class="skill-cat-icon" aria-hidden="true">&lt;/&gt;</span>
+              <h3>Programming Languages</h3>
+            </div>
+            <div class="skill-badges">
+              <span class="skill-badge">C</span>
+              <span class="skill-badge">C++</span>
+              <span class="skill-badge">Python</span>
+              <span class="skill-badge">Java</span>
+            </div>
+          </article>
+
+          <article class="card skill-category-card reveal" data-delay="60">
+            <div class="skill-cat-header">
+              <span class="skill-cat-icon" aria-hidden="true">DB</span>
+              <h3>Database</h3>
+            </div>
+            <div class="skill-badges">
+              <span class="skill-badge">DBMS</span>
+              <span class="skill-badge">SQL</span>
+            </div>
+          </article>
+
+          <article class="card skill-category-card reveal" data-delay="120">
+            <div class="skill-cat-header">
+              <span class="skill-cat-icon" aria-hidden="true">CS</span>
+              <h3>Core Concepts</h3>
+            </div>
+            <div class="skill-badges">
+              <span class="skill-badge">Data Structures and Algorithms (DSA)</span>
+              <span class="skill-badge">Object-Oriented Programming (OOPS)</span>
+              <span class="skill-badge">Operating Systems (OS)</span>
+            </div>
+          </article>
+
+          <article class="card skill-category-card reveal" data-delay="180">
+            <div class="skill-cat-header">
+              <span class="skill-cat-icon" aria-hidden="true">UI</span>
+              <h3>Web Development</h3>
+            </div>
+            <div class="skill-badges">
+              <span class="skill-badge">HTML</span>
+              <span class="skill-badge">CSS</span>
+              <span class="skill-badge">JavaScript</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Projects</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">
+            Academic and applied engineering projects spanning AI, blockchain smart contracts, embedded vision, and mobile navigation.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="card project-card reveal">
+            <div class="project-top">
+              <span class="project-index">01</span>
+              <span class="project-domain">AI &amp; Blockchain</span>
+            </div>
+            <h3>An AI-Driven Blockchain Framework for Invoice Verification Using HFS in Supply Chain Finance</h3>
+            <p class="project-desc">
+              Developed an invoice verification system using Hybrid Fraud Score
+              (HFS) for fraud detection and risk assessment. Implemented Solidity
+              smart contracts and blockchain for secure, immutable and
+              tamper-proof invoice records.
+            </p>
+            <div class="project-tags">
+              <span>Hybrid Fraud Score (HFS)</span>
+              <span>Solidity</span>
+              <span>Blockchain</span>
+              <span>Supply Chain Finance</span>
+            </div>
+            <!-- Add a GitHub repository button here once a dedicated public repository URL is available -->
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card project-card reveal" data-delay="90">
+            <div class="project-top">
+              <span class="project-index">02</span>
+              <span class="project-domain">AI &amp; Embedded Vision</span>
+            </div>
+            <h3>AI Wound Monitor</h3>
+            <p class="project-desc">
+              Developed an AI-based wound monitoring system using ESP32-CAM for
+              image capture and real-time wound assessment. Implemented image
+              processing and machine learning techniques to analyze wound images
+              and support remote monitoring.
+            </p>
+            <div class="project-tags">
+              <span>ESP32-CAM</span>
+              <span>Image Processing</span>
+              <span>Machine Learning</span>
+              <span>Remote Monitoring</span>
+            </div>
+            <!-- Add a GitHub repository button here once a dedicated public repository URL is available -->
+          </article>
+
+          <!-- Project 3 -->
+          <article class="card project-card reveal" data-delay="180">
+            <div class="project-top">
+              <span class="project-index">03</span>
+              <span class="project-domain">Android &amp; Maps</span>
+            </div>
+            <h3>MAPMYCAMPUS</h3>
+            <p class="project-desc">
+              Developed a campus navigation and location-based application using
+              Android Studio, integrating Google Maps API, GPS and interactive
+              map features for efficient campus navigation and location
+              discovery.
+            </p>
+            <div class="project-tags">
+              <span>Android Studio</span>
+              <span>Google Maps API</span>
+              <span>GPS</span>
+              <span>Location Services</span>
+            </div>
+            <!-- Add a GitHub repository button here once a dedicated public repository URL is available -->
+          </article>
+        </div>
+
+        <div class="projects-github-cta reveal">
+          <a
+            href="https://github.com/mharipriya12"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-secondary"
+          >
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+            </svg>
+            <span>Explore My GitHub Profile (@mharipriya12)</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EXPERIENCE / INTERNSHIPS SECTION ==================== -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Experience</span>
+          <h2 class="section-title">Internships &amp; Industry Exposure</h2>
+          <p class="section-subtitle">
+            Hands-on industry internships across software development and enterprise SAP Materials Management.
+          </p>
+        </div>
+
+        <div class="timeline vertical-timeline">
+          <article class="card timeline-card reveal">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <div class="timeline-badge">July 2025</div>
+            <div class="timeline-header">
+              <div>
+                <h3>Student Intern</h3>
+                <p class="institution">Yaadum International Technologies</p>
+              </div>
+              <div class="score-pill secondary">Trichy</div>
+            </div>
+            <p class="timeline-desc">
+              Gained hands-on experience in SAP MM, covering Procurement,
+              Procure-to-Pay (P2P), Inventory Management, Vendor Management,
+              Master Data and SAP MM configuration.
+            </p>
+          </article>
+
+          <article class="card timeline-card reveal" data-delay="90">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <div class="timeline-badge">June 2025</div>
+            <div class="timeline-header">
+              <div>
+                <h3>Student Intern</h3>
+                <p class="institution">Zlendo Technologies Private Limited</p>
+              </div>
+              <div class="score-pill secondary">Madurai</div>
+            </div>
+            <p class="timeline-desc">
+              Worked on assigned software development tasks and project activities
+              during the internship, gaining practical exposure to the software
+              development lifecycle.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CERTIFICATIONS SECTION ==================== -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Certifications</span>
+          <h2 class="section-title">Verified Certifications</h2>
+          <p class="section-subtitle">
+            Completed technical, analytical, and professional skill certifications.
+          </p>
+        </div>
+
+        <div class="certs-grid">
+          <article class="card cert-card reveal">
+            <div class="cert-header">
+              <div class="cert-badge-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="8" r="6" />
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+                </svg>
+              </div>
+              <span class="status-pill completed">Completed</span>
+            </div>
+            <h3>Analytics for Decision Making</h3>
+            <p class="cert-issuer">Swayam Plus</p>
+            <p class="cert-desc">
+              Applied data analytics and quantitative reasoning frameworks for
+              structured business and operational decision making.
+            </p>
+          </article>
+
+          <article class="card cert-card reveal" data-delay="60">
+            <div class="cert-header">
+              <div class="cert-badge-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="8" r="6" />
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+                </svg>
+              </div>
+              <span class="status-pill completed">Completed</span>
+            </div>
+            <h3>Life Skills (Jeevan Kaushal) 2.0</h3>
+            <p class="cert-issuer">Wadhwani</p>
+            <p class="cert-desc">
+              Developed workplace communication, collaboration, professional
+              ethics, and interpersonal effectiveness.
+            </p>
+          </article>
+
+          <article class="card cert-card reveal" data-delay="120">
+            <div class="cert-header">
+              <div class="cert-badge-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="8" r="6" />
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+                </svg>
+              </div>
+              <span class="status-pill completed">Completed</span>
+            </div>
+            <h3>Data Science Tools</h3>
+            <p class="cert-issuer">Cognitivclass</p>
+            <p class="cert-desc">
+              Gained familiarity with core data science tooling, notebooks, and
+              analytical workflows.
+            </p>
+          </article>
+
+          <article class="card cert-card reveal" data-delay="180">
+            <div class="cert-header">
+              <div class="cert-badge-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="8" r="6" />
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+                </svg>
+              </div>
+              <span class="status-pill completed">Completed</span>
+            </div>
+            <h3>HTML5: The Language</h3>
+            <p class="cert-issuer">Infosys</p>
+            <p class="cert-desc">
+              Strengthened semantic markup, document structure, and modern web
+              standards using HTML5.
+            </p>
+          </article>
+
+          <article class="card cert-card reveal" data-delay="240">
+            <div class="cert-header">
+              <div class="cert-badge-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="8" r="6" />
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+                </svg>
+              </div>
+              <span class="status-pill completed">Completed</span>
+            </div>
+            <h3>Oracle Java Foundation</h3>
+            <p class="cert-issuer">Oracle</p>
+            <p class="cert-desc">
+              Foundational mastery of Java syntax, object-oriented programming
+              concepts, and core language principles.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== LEADERSHIP AND ACTIVITIES SECTION ==================== -->
+    <section id="leadership" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Leadership &amp; Activities</span>
+          <h2 class="section-title">Campus Responsibility &amp; Coordination</h2>
+          <p class="section-subtitle">
+            Leadership roles demonstrating teamwork, student representation, and event coordination.
+          </p>
+        </div>
+
+        <div class="leadership-grid">
+          <article class="card leadership-card reveal">
+            <div class="leadership-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+            </div>
+            <h3>Placement Representative</h3>
+            <p>
+              Coordinating between students and placement cell activities,
+              supporting clear communication and timely placement readiness.
+            </p>
+          </article>
+
+          <article class="card leadership-card reveal" data-delay="80">
+            <div class="leadership-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                <polyline points="2 17 12 22 22 17" />
+                <polyline points="2 12 12 17 22 12" />
+              </svg>
+            </div>
+            <h3>Technical Club Coordinator</h3>
+            <p>
+              Organizing peer learning initiatives, technical sessions, and
+              student-driven engineering club activities.
+            </p>
+          </article>
+
+          <article class="card leadership-card reveal" data-delay="160">
+            <div class="leadership-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                <polyline points="9 22 9 12 15 12 15 22" />
+              </svg>
+            </div>
+            <h3>Hostel Mess Representative</h3>
+            <p>
+              Representing student feedback constructively and collaborating with
+              hostel administration to maintain quality and coordination.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Contact</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">
+            Open to software developer internships, placement roles, and technical collaborations.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="card contact-info-card">
+              <h3>Direct Contact</h3>
+              <p class="contact-lead">
+                Feel free to reach out via email, phone, LinkedIn, or GitHub.
+              </p>
+
+              <ul class="contact-list">
+                <li>
+                  <div class="contact-item">
+                    <span class="contact-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                        <polyline points="22,6 12,13 2,6" />
+                      </svg>
+                    </span>
+                    <div class="contact-item-body">
+                      <span class="contact-label">Email</span>
+                      <a
+                        href="mailto:haripriya61912@gmail.com"
+                        class="contact-value"
+                        id="contactEmailLink"
+                      >
+                        haripriya61912@gmail.com
+                      </a>
+                    </div>
+                    <button
+                      type="button"
+                      class="copy-btn"
+                      id="copyEmailBtn"
+                      aria-label="Copy email address"
+                      title="Copy email address"
+                    >
+                      Copy
+                    </button>
+                  </div>
+                </li>
+
+                <li>
+                  <a href="tel:+919363297507" class="contact-item contact-item-link">
+                    <span class="contact-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                      </svg>
+                    </span>
+                    <div class="contact-item-body">
+                      <span class="contact-label">Phone</span>
+                      <span class="contact-value">9363297507</span>
+                    </div>
+                    <span class="external-arrow" aria-hidden="true">&nearr;</span>
+                  </a>
+                </li>
+
+                <li>
+                  <a
+                    href="https://www.linkedin.com/in/hari-priya-muthukrishnan-2b5b47318/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-item contact-item-link"
+                  >
+                    <span class="contact-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                      </svg>
+                    </span>
+                    <div class="contact-item-body">
+                      <span class="contact-label">LinkedIn</span>
+                      <span class="contact-value">hari-priya-muthukrishnan-2b5b47318</span>
+                    </div>
+                    <span class="external-arrow" aria-hidden="true">&nearr;</span>
+                  </a>
+                </li>
+
+                <li>
+                  <a
+                    href="https://github.com/mharipriya12"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-item contact-item-link"
+                  >
+                    <span class="contact-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                      </svg>
+                    </span>
+                    <div class="contact-item-body">
+                      <span class="contact-label">GitHub</span>
+                      <span class="contact-value">github.com/mharipriya12</span>
+                    </div>
+                    <span class="external-arrow" aria-hidden="true">&nearr;</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Contact Form UI -->
+          <div class="contact-form-wrap reveal" data-delay="100">
+            <form class="card contact-form" id="contactForm" novalidate>
+              <h3>Send a Message</h3>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="senderName">Name</label>
+                  <input
+                    type="text"
+                    id="senderName"
+                    name="name"
+                    placeholder="Your name"
+                    required
+                  />
+                  <span class="field-error" id="nameError" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="senderEmail">Email</label>
+                  <input
+                    type="email"
+                    id="senderEmail"
+                    name="email"
+                    placeholder="you@example.com"
+                    required
+                  />
+                  <span class="field-error" id="emailError" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="messageSubject">Subject</label>
+                <input
+                  type="text"
+                  id="messageSubject"
+                  name="subject"
+                  placeholder="Internship / Placement Inquiry"
+                  required
+                />
+                <span class="field-error" id="subjectError" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="messageBody">Message</label>
+                <textarea
+                  id="messageBody"
+                  name="message"
+                  rows="4"
+                  placeholder="Write your message here..."
+                  required
+                ></textarea>
+                <span class="field-error" id="messageError" aria-live="polite"></span>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary" id="submitContactBtn">
+                  <span>Send Message</span>
+                </button>
+                <p class="form-note">
+                  Messages are delivered directly via the secure backend endpoint (<code>/api/contact</code>) once configured.
+                </p>
+              </div>
+
+              <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-name">Hari Priya Muthukrishnan</p>
+        <p class="footer-privacy">
+          Privacy Notice: Basic, non-identifying visit analytics (visit timestamp, page path, referrer, and browser/device category) are logged to notify the site owner of visits. Personal details are never collected unless voluntarily submitted through the contact form.
+        </p>
+      </div>
+      <p class="footer-copy">
+        &copy; <span id="currentYear">2026</span> Hari Priya Muthukrishnan. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING BACK-TO-TOP BUTTON ==================== -->
+  <button
+    type="button"
+    class="back-to-top"
+    id="backToTop"
+    aria-label="Back to top"
+    title="Back to top"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <!-- ==================== RESUME PREVIEW MODAL ==================== -->
+  <div
+    class="modal-backdrop"
+    id="resumeModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="resumeModalTitle"
+    hidden
+  >
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <span class="section-tag">Resume Overview</span>
+          <h2 id="resumeModalTitle">Hari Priya Muthukrishnan</h2>
+        </div>
+        <button
+          type="button"
+          class="modal-close"
+          id="closeResumeBtn"
+          aria-label="Close resume preview"
+        >
+          &times;
+        </button>
+      </div>
+
+      <div class="modal-body" id="resumePrintable">
+        <p class="resume-role">
+          B.Tech – Computer Science and Business Systems &bull; Thiagarajar College of Engineering, Madurai &bull; CGPA: 8.59/10
+        </p>
+        <p class="resume-contact-line">
+          Madurai, Tamil Nadu, India &bull; haripriya61912@gmail.com &bull; 9363297507
+        </p>
+
+        <div class="resume-block">
+          <h4>Education</h4>
+          <ul>
+            <li><strong>B.Tech – Computer Science and Business Systems</strong>, Thiagarajar College of Engineering, Madurai — CGPA: 8.59/10</li>
+            <li><strong>Class XII (2023–2024)</strong>, Oxford Matriculation Higher Secondary School, Sivagangai — 91.5%</li>
+            <li><strong>Class X (2021–2022)</strong>, Oxford Matriculation Higher Secondary School, Sivagangai — 92.2%</li>
+          </ul>
+        </div>
+
+        <div class="resume-block">
+          <h4>Technical Skills</h4>
+          <p><strong>Languages:</strong> C, C++, Python, Java &bull; <strong>Database:</strong> DBMS, SQL &bull; <strong>Core:</strong> DSA, OOPS, OS &bull; <strong>Web:</strong> HTML, CSS, JavaScript</p>
+        </div>
+
+        <div class="resume-block">
+          <h4>Internships</h4>
+          <ul>
+            <li><strong>Yaadum International Technologies</strong> (July 2025, Trichy) — Student Intern: SAP MM, Procurement, P2P, Inventory &amp; Vendor Management, Master Data, configuration.</li>
+            <li><strong>Zlendo Technologies Private Limited</strong> (June 2025, Madurai) — Student Intern: Software development tasks and SDLC exposure.</li>
+          </ul>
+        </div>
+
+        <div class="resume-block">
+          <h4>Projects</h4>
+          <ul>
+            <li><strong>An AI-Driven Blockchain Framework for Invoice Verification Using HFS in Supply Chain Finance</strong> — Hybrid Fraud Score (HFS), Solidity smart contracts, tamper-proof invoice records.</li>
+            <li><strong>AI Wound Monitor</strong> — ESP32-CAM real-time capture, image processing, and ML-based remote wound assessment.</li>
+            <li><strong>MAPMYCAMPUS</strong> — Android Studio campus navigation app with Google Maps API and GPS.</li>
+          </ul>
+        </div>
+
+        <div class="resume-block">
+          <h4>Certifications &amp; Leadership</h4>
+          <p>Swayam Plus (Analytics for Decision Making) &bull; Wadhwani (Life Skills 2.0) &bull; Cognitivclass (Data Science Tools) &bull; Infosys (HTML5: The Language) &bull; Oracle Java Foundation</p>
+          <p><strong>Leadership:</strong> Placement Representative, Technical Club Coordinator, Hostel Mess Representative</p>
+        </div>
+
+        <div class="modal-actions">
+          <a
+            href="resume.pdf"
+            download="Hari_Priya_Muthukrishnan_Resume.pdf"
+            class="btn btn-primary"
+            id="modalDownloadResumeBtn"
+          >
+            Download Resume PDF
+          </a>
+          <button type="button" class="btn btn-secondary" id="printResumeBtn">
+            Print / Save Page as PDF
+          </button>
+        </div>
+        <p class="modal-hint" id="resumeHint"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

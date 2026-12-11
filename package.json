@@ -1,0 +1,12 @@
+{
+  "name": "haripriya-portfolio",
+  "version": "1.0.0",
+  "description": "Single-page resume portfolio for Hari Priya Muthukrishnan with serverless visitor notifications and contact form delivery.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
